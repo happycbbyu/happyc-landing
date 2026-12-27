@@ -1,5 +1,5 @@
 {
-  "name": "happyc-landing",
+  "name": "happyc-landingpage",
   "compatibility_date": "2026-12-15",
   "build": {
     "command": "node .github/prepare-static.mjs"
