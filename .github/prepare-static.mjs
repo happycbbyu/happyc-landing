@@ -32,6 +32,12 @@ if (!existsSync(thumb)) {
 }
 stage('calculator/index.html');
 
+// Snapshot of happycbbyu/happyc-tax @ 37eebfae49b88f7c3383db79c4ffab8922b67d6f.
+// Refresh the calculator and both linked PDFs together when publishing a revision.
+stage('baby-tax/index.html');
+stage('baby-tax/files/happyc-2026-checklist.pdf');
+stage('baby-tax/files/happyc-2026-note.pdf');
+
 writeFileSync(join(output, '_headers'), `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
